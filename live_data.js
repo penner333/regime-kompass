@@ -1,6 +1,6 @@
 window.LIVE_COMPASS_DATA = {
   "version": "v0.9",
-  "updated_at": "29.11.2026 · 00:46 Uhr",
+  "updated_at": "29.11.2026 · 06:55 Uhr",
   "macro_summary": {
     "m2_yoy": 5.89,
     "hy_spread": 3.77,
@@ -21,11 +21,11 @@ window.LIVE_COMPASS_DATA = {
       "name": "Bitcoin",
       "ticker": "BTC-USD",
       "profile": "crypto",
-      "price": 59159.03,
+      "price": 59407.05,
       "currency": "USD",
-      "rsi": 33,
+      "rsi": 34,
       "scores": {
-        "1w": 15,
+        "1w": 16,
         "1m": 18,
         "1y": 39,
         "5y": 46
@@ -58,7 +58,7 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Trend- & Strukturqualität",
           "score": 12,
-          "summary": "30T-Impuls -21.9 %, Abstand zum 200T-Schnitt 0.83x, RSI(14) bei 33."
+          "summary": "30T-Impuls -21.6 %, Abstand zum 200T-Schnitt 0.83x, RSI(14) bei 34."
         },
         {
           "title": "Relative Stärke & Marktbreite",
@@ -68,7 +68,7 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Bewertung & Zyklus-Position",
           "score": 47,
-          "summary": "Position in 52W-Spanne bei 9 %, Kapitulations-Index 32/100."
+          "summary": "Position in 52W-Spanne bei 10 %, Kapitulations-Index 32/100."
         }
       ]
     },
@@ -77,12 +77,12 @@ window.LIVE_COMPASS_DATA = {
       "name": "Ethereum",
       "ticker": "ETH-USD",
       "profile": "crypto",
-      "price": 1640.5,
+      "price": 1648.92,
       "currency": "USD",
-      "rsi": 33,
+      "rsi": 34,
       "scores": {
-        "1w": 15,
-        "1m": 17,
+        "1w": 16,
+        "1m": 18,
         "1y": 41,
         "5y": 48
       },
@@ -114,12 +114,12 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Trend- & Strukturqualität",
           "score": 13,
-          "summary": "30T-Impuls -26.6 %, Abstand zum 200T-Schnitt 0.78x, RSI(14) bei 33."
+          "summary": "30T-Impuls -26.2 %, Abstand zum 200T-Schnitt 0.78x, RSI(14) bei 34."
         },
         {
           "title": "Relative Stärke & Marktbreite",
           "score": 17,
-          "summary": "4W-Performance vs. BTC -6.0 %, Volumen-Aktivität 0.08x zum 20W-Schnitt."
+          "summary": "4W-Performance vs. BTC -5.9 %, Volumen-Aktivität 0.08x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -133,11 +133,11 @@ window.LIVE_COMPASS_DATA = {
       "name": "Solana",
       "ticker": "SOL-USD",
       "profile": "crypto",
-      "price": 70.19,
+      "price": 70.72,
       "currency": "USD",
       "rsi": 37,
       "scores": {
-        "1w": 16,
+        "1w": 17,
         "1m": 19,
         "1y": 41,
         "5y": 48
@@ -170,17 +170,17 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Trend- & Strukturqualität",
           "score": 13,
-          "summary": "30T-Impuls -22.1 %, Abstand zum 200T-Schnitt 0.81x, RSI(14) bei 37."
+          "summary": "30T-Impuls -21.5 %, Abstand zum 200T-Schnitt 0.82x, RSI(14) bei 37."
         },
         {
           "title": "Relative Stärke & Marktbreite",
           "score": 22,
-          "summary": "4W-Performance vs. BTC -0.2 %, Volumen-Aktivität 0.07x zum 20W-Schnitt."
+          "summary": "4W-Performance vs. BTC +0.1 %, Volumen-Aktivität 0.07x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
           "score": 47,
-          "summary": "Position in 52W-Spanne bei 11 %, Kapitulations-Index 30/100."
+          "summary": "Position in 52W-Spanne bei 12 %, Kapitulations-Index 30/100."
         }
       ]
     },
@@ -189,12 +189,12 @@ window.LIVE_COMPASS_DATA = {
       "name": "Cardano",
       "ticker": "ADA-USD",
       "profile": "crypto",
-      "price": 0.1448,
+      "price": 0.1437,
       "currency": "USD",
       "rsi": 35,
       "scores": {
         "1w": 24,
-        "1m": 26,
+        "1m": 25,
         "1y": 39,
         "5y": 44
       },
@@ -226,12 +226,12 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Trend- & Strukturqualität",
           "score": 16,
-          "summary": "30T-Impuls -21.3 %, Abstand zum 200T-Schnitt 0.69x, RSI(14) bei 35."
+          "summary": "30T-Impuls -21.9 %, Abstand zum 200T-Schnitt 0.68x, RSI(14) bei 35."
         },
         {
           "title": "Relative Stärke & Marktbreite",
-          "score": 23,
-          "summary": "4W-Performance vs. BTC +0.8 %, Volumen-Aktivität 0.04x zum 20W-Schnitt."
+          "score": 21,
+          "summary": "4W-Performance vs. BTC -0.4 %, Volumen-Aktivität 0.04x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -245,7 +245,7 @@ window.LIVE_COMPASS_DATA = {
       "name": "Sui",
       "ticker": "SUI20947-USD",
       "profile": "crypto",
-      "price": 0.6527,
+      "price": 0.6519,
       "currency": "USD",
       "rsi": 38,
       "scores": {
@@ -282,17 +282,17 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Trend- & Strukturqualität",
           "score": 16,
-          "summary": "30T-Impuls -24.8 %, Abstand zum 200T-Schnitt 0.76x, RSI(14) bei 38."
+          "summary": "30T-Impuls -24.9 %, Abstand zum 200T-Schnitt 0.76x, RSI(14) bei 38."
         },
         {
           "title": "Relative Stärke & Marktbreite",
           "score": 28,
-          "summary": "4W-Performance vs. BTC -3.7 %, Volumen-Aktivität 0.06x zum 20W-Schnitt."
+          "summary": "4W-Performance vs. BTC -4.2 %, Volumen-Aktivität 0.06x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
-          "score": 51,
-          "summary": "Position in 52W-Spanne bei 4 %, Kapitulations-Index 36/100."
+          "score": 52,
+          "summary": "Position in 52W-Spanne bei 4 %, Kapitulations-Index 37/100."
         }
       ]
     },
@@ -301,7 +301,7 @@ window.LIVE_COMPASS_DATA = {
       "name": "Avalanche",
       "ticker": "AVAX-USD",
       "profile": "crypto",
-      "price": 6.432,
+      "price": 6.429,
       "currency": "USD",
       "rsi": 37,
       "scores": {
@@ -342,8 +342,8 @@ window.LIVE_COMPASS_DATA = {
         },
         {
           "title": "Relative Stärke & Marktbreite",
-          "score": 31,
-          "summary": "4W-Performance vs. BTC -1.1 %, Volumen-Aktivität 0.07x zum 20W-Schnitt."
+          "score": 30,
+          "summary": "4W-Performance vs. BTC -1.6 %, Volumen-Aktivität 0.07x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -404,8 +404,8 @@ window.LIVE_COMPASS_DATA = {
       "scores": {
         "1w": 33,
         "1m": 34,
-        "1y": 47,
-        "5y": 49
+        "1y": 48,
+        "5y": 50
       },
       "regime": "Gegenwind",
       "pillars": {
@@ -439,8 +439,8 @@ window.LIVE_COMPASS_DATA = {
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 59,
-          "summary": "Kupfer/Gold-Trend (13W) +4.6 %, VIX bei 23.8, DXY +2.1 %."
+          "score": 61,
+          "summary": "Kupfer/Gold-Trend (13W) +5.4 %, VIX bei 23.8, DXY +2.1 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -461,7 +461,7 @@ window.LIVE_COMPASS_DATA = {
         "1w": 19,
         "1m": 21,
         "1y": 45,
-        "5y": 50
+        "5y": 51
       },
       "regime": "Gegenwind",
       "pillars": {
@@ -495,8 +495,8 @@ window.LIVE_COMPASS_DATA = {
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 83,
-          "summary": "Kupfer/Gold-Trend (13W) +4.6 %, VIX bei 23.8, DXY +2.1 %."
+          "score": 85,
+          "summary": "Kupfer/Gold-Trend (13W) +5.4 %, VIX bei 23.8, DXY +2.1 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -551,8 +551,8 @@ window.LIVE_COMPASS_DATA = {
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 54,
-          "summary": "Kupfer/Gold-Trend (13W) +4.6 %, VIX bei 23.8, DXY +2.1 %."
+          "score": 56,
+          "summary": "Kupfer/Gold-Trend (13W) +5.4 %, VIX bei 23.8, DXY +2.1 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -566,9 +566,9 @@ window.LIVE_COMPASS_DATA = {
       "name": "Gold",
       "ticker": "GC=F",
       "profile": "tradfi",
-      "price": 3639.6,
+      "price": 3668.5,
       "currency": "USD",
-      "rsi": 35,
+      "rsi": 36,
       "scores": {
         "1w": 12,
         "1m": 15,
@@ -603,17 +603,17 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Trend- & Strukturqualität",
           "score": 15,
-          "summary": "30T-Impuls -6.7 %, Abstand zum 200T-Schnitt 0.83x, RSI(14) bei 35."
+          "summary": "30T-Impuls -5.9 %, Abstand zum 200T-Schnitt 0.84x, RSI(14) bei 36."
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 48,
-          "summary": "Kupfer/Gold-Trend (13W) +4.6 %, VIX bei 23.8, DXY +2.1 %."
+          "score": 54,
+          "summary": "Kupfer/Gold-Trend (13W) +5.4 %, VIX bei 23.8, DXY +2.1 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
-          "score": 62,
-          "summary": "Position in 52W-Spanne bei 10 %, Kapitulations-Index 38/100."
+          "score": 64,
+          "summary": "Position in 52W-Spanne bei 11 %, Kapitulations-Index 42/100."
         }
       ]
     }
