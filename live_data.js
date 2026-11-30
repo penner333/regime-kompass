@@ -1,12 +1,12 @@
 window.LIVE_COMPASS_DATA = {
   "version": "v0.9",
-  "updated_at": "30.11.2026 · 07:18 Uhr",
+  "updated_at": "30.11.2026 · 13:00 Uhr",
   "macro_summary": {
     "m2_yoy": 5.89,
     "hy_spread": 3.77,
-    "usdjpy": 159.71,
+    "usdjpy": 159.62,
     "jpy_shock": false,
-    "vix": 23.8,
+    "vix": 23.6,
     "fng": 19
   },
   "benchmark": {
@@ -21,12 +21,12 @@ window.LIVE_COMPASS_DATA = {
       "name": "Bitcoin",
       "ticker": "BTC-USD",
       "profile": "crypto",
-      "price": 59929.94,
+      "price": 59509.5,
       "currency": "USD",
       "rsi": 34,
       "scores": {
         "1w": 16,
-        "1m": 18,
+        "1m": 17,
         "1y": 38,
         "5y": 45
       },
@@ -52,23 +52,23 @@ window.LIVE_COMPASS_DATA = {
       "signals": [
         {
           "title": "Makro- & Liquiditätsregime",
-          "score": 52,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "score": 51,
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
           "score": 12,
-          "summary": "30T-Impuls -20.9 %, Abstand zum 200T-Schnitt 0.84x, RSI(14) bei 34."
+          "summary": "30T-Impuls -21.4 %, Abstand zum 200T-Schnitt 0.83x, RSI(14) bei 34."
         },
         {
           "title": "Relative Stärke & Marktbreite",
           "score": 30,
-          "summary": "4W-Performance vs. BTC +0.0 %, Volumen-Aktivität 0.32x zum 20W-Schnitt."
+          "summary": "4W-Performance vs. BTC +0.0 %, Volumen-Aktivität 0.31x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
           "score": 46,
-          "summary": "Position in 52W-Spanne bei 11 %, Kapitulations-Index 32/100."
+          "summary": "Position in 52W-Spanne bei 10 %, Kapitulations-Index 32/100."
         }
       ]
     },
@@ -77,7 +77,7 @@ window.LIVE_COMPASS_DATA = {
       "name": "Ethereum",
       "ticker": "ETH-USD",
       "profile": "crypto",
-      "price": 1669.98,
+      "price": 1657.08,
       "currency": "USD",
       "rsi": 34,
       "scores": {
@@ -109,22 +109,22 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Makro- & Liquiditätsregime",
           "score": 51,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
           "score": 13,
-          "summary": "30T-Impuls -25.3 %, Abstand zum 200T-Schnitt 0.79x, RSI(14) bei 34."
+          "summary": "30T-Impuls -25.9 %, Abstand zum 200T-Schnitt 0.79x, RSI(14) bei 34."
         },
         {
           "title": "Relative Stärke & Marktbreite",
           "score": 17,
-          "summary": "4W-Performance vs. BTC -5.6 %, Volumen-Aktivität 0.30x zum 20W-Schnitt."
+          "summary": "4W-Performance vs. BTC -5.6 %, Volumen-Aktivität 0.29x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
           "score": 50,
-          "summary": "Position in 52W-Spanne bei 8 %, Kapitulations-Index 33/100."
+          "summary": "Position in 52W-Spanne bei 8 %, Kapitulations-Index 34/100."
         }
       ]
     },
@@ -133,13 +133,13 @@ window.LIVE_COMPASS_DATA = {
       "name": "Solana",
       "ticker": "SOL-USD",
       "profile": "crypto",
-      "price": 72.0,
+      "price": 71.31,
       "currency": "USD",
-      "rsi": 38,
+      "rsi": 37,
       "scores": {
-        "1w": 18,
-        "1m": 20,
-        "1y": 42,
+        "1w": 17,
+        "1m": 19,
+        "1y": 41,
         "5y": 48
       },
       "regime": "Gegenwind",
@@ -165,22 +165,22 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Makro- & Liquiditätsregime",
           "score": 51,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
           "score": 13,
-          "summary": "30T-Impuls -20.1 %, Abstand zum 200T-Schnitt 0.83x, RSI(14) bei 38."
+          "summary": "30T-Impuls -20.8 %, Abstand zum 200T-Schnitt 0.82x, RSI(14) bei 37."
         },
         {
           "title": "Relative Stärke & Marktbreite",
-          "score": 24,
-          "summary": "4W-Performance vs. BTC +1.0 %, Volumen-Aktivität 0.30x zum 20W-Schnitt."
+          "score": 23,
+          "summary": "4W-Performance vs. BTC +0.8 %, Volumen-Aktivität 0.29x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
           "score": 47,
-          "summary": "Position in 52W-Spanne bei 13 %, Kapitulations-Index 30/100."
+          "summary": "Position in 52W-Spanne bei 12 %, Kapitulations-Index 30/100."
         }
       ]
     },
@@ -189,7 +189,7 @@ window.LIVE_COMPASS_DATA = {
       "name": "Cardano",
       "ticker": "ADA-USD",
       "profile": "crypto",
-      "price": 0.1448,
+      "price": 0.1438,
       "currency": "USD",
       "rsi": 35,
       "scores": {
@@ -221,12 +221,12 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Makro- & Liquiditätsregime",
           "score": 51,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
           "score": 16,
-          "summary": "30T-Impuls -21.2 %, Abstand zum 200T-Schnitt 0.69x, RSI(14) bei 35."
+          "summary": "30T-Impuls -21.8 %, Abstand zum 200T-Schnitt 0.68x, RSI(14) bei 35."
         },
         {
           "title": "Relative Stärke & Marktbreite",
@@ -236,7 +236,7 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Bewertung & Zyklus-Position",
           "score": 56,
-          "summary": "Position in 52W-Spanne bei 3 %, Kapitulations-Index 39/100."
+          "summary": "Position in 52W-Spanne bei 3 %, Kapitulations-Index 40/100."
         }
       ]
     },
@@ -245,14 +245,14 @@ window.LIVE_COMPASS_DATA = {
       "name": "Sui",
       "ticker": "SUI20947-USD",
       "profile": "crypto",
-      "price": 0.6607,
+      "price": 0.6527,
       "currency": "USD",
       "rsi": 38,
       "scores": {
         "1w": 27,
         "1m": 28,
-        "1y": 39,
-        "5y": 43
+        "1y": 37,
+        "5y": 42
       },
       "regime": "Gegenwind",
       "pillars": {
@@ -277,22 +277,22 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Makro- & Liquiditätsregime",
           "score": 51,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
-          "score": 17,
-          "summary": "30T-Impuls -23.9 %, Abstand zum 200T-Schnitt 0.77x, RSI(14) bei 38."
+          "score": 16,
+          "summary": "30T-Impuls -24.8 %, Abstand zum 200T-Schnitt 0.76x, RSI(14) bei 38."
         },
         {
           "title": "Relative Stärke & Marktbreite",
           "score": 28,
-          "summary": "4W-Performance vs. BTC -3.8 %, Volumen-Aktivität 0.20x zum 20W-Schnitt."
+          "summary": "4W-Performance vs. BTC -4.3 %, Volumen-Aktivität 0.20x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
-          "score": 51,
-          "summary": "Position in 52W-Spanne bei 5 %, Kapitulations-Index 36/100."
+          "score": 52,
+          "summary": "Position in 52W-Spanne bei 4 %, Kapitulations-Index 37/100."
         }
       ]
     },
@@ -301,7 +301,7 @@ window.LIVE_COMPASS_DATA = {
       "name": "Avalanche",
       "ticker": "AVAX-USD",
       "profile": "crypto",
-      "price": 6.442,
+      "price": 6.41,
       "currency": "USD",
       "rsi": 37,
       "scores": {
@@ -333,17 +333,17 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Makro- & Liquiditätsregime",
           "score": 51,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
           "score": 14,
-          "summary": "30T-Impuls -22.7 %, Abstand zum 200T-Schnitt 0.79x, RSI(14) bei 37."
+          "summary": "30T-Impuls -23.0 %, Abstand zum 200T-Schnitt 0.79x, RSI(14) bei 37."
         },
         {
           "title": "Relative Stärke & Marktbreite",
-          "score": 29,
-          "summary": "4W-Performance vs. BTC -2.2 %, Volumen-Aktivität 0.26x zum 20W-Schnitt."
+          "score": 30,
+          "summary": "4W-Performance vs. BTC -2.0 %, Volumen-Aktivität 0.27x zum 20W-Schnitt."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -398,14 +398,14 @@ window.LIVE_COMPASS_DATA = {
       "name": "MSCI World",
       "ticker": "EUNL.DE",
       "profile": "tradfi",
-      "price": 127.2,
+      "price": 128.33,
       "currency": "EUR",
-      "rsi": 53,
+      "rsi": 55,
       "scores": {
         "1w": 33,
         "1m": 34,
-        "1y": 47,
-        "5y": 49
+        "1y": 45,
+        "5y": 47
       },
       "regime": "Gegenwind",
       "pillars": {
@@ -418,8 +418,8 @@ window.LIVE_COMPASS_DATA = {
           "tone": "bear"
         },
         "rel_vol": {
-          "status": "Neutral",
-          "tone": "neutral"
+          "status": "Schwach",
+          "tone": "bear"
         },
         "valuation": {
           "status": "Neutral",
@@ -429,23 +429,23 @@ window.LIVE_COMPASS_DATA = {
       "signals": [
         {
           "title": "Makro- & Liquiditätsregime",
-          "score": 52,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "score": 51,
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
-          "score": 42,
-          "summary": "30T-Impuls -1.9 %, Abstand zum 200T-Schnitt 1.03x, RSI(14) bei 53."
+          "score": 43,
+          "summary": "30T-Impuls +0.8 %, Abstand zum 200T-Schnitt 1.04x, RSI(14) bei 55."
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 57,
-          "summary": "Kupfer/Gold-Trend (13W) +3.7 %, VIX bei 23.8, DXY +1.9 %."
+          "score": 34,
+          "summary": "Kupfer/Gold-Trend (13W) +2.7 %, VIX bei 23.6, DXY +2.0 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
-          "score": 59,
-          "summary": "Position in 52W-Spanne bei 79 %, Kapitulations-Index 67/100."
+          "score": 51,
+          "summary": "Position in 52W-Spanne bei 84 %, Kapitulations-Index 53/100."
         }
       ]
     },
@@ -458,9 +458,9 @@ window.LIVE_COMPASS_DATA = {
       "currency": "USD",
       "rsi": 36,
       "scores": {
-        "1w": 19,
+        "1w": 18,
         "1m": 21,
-        "1y": 45,
+        "1y": 44,
         "5y": 50
       },
       "regime": "Gegenwind",
@@ -485,8 +485,8 @@ window.LIVE_COMPASS_DATA = {
       "signals": [
         {
           "title": "Makro- & Liquiditätsregime",
-          "score": 52,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "score": 51,
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
@@ -495,8 +495,8 @@ window.LIVE_COMPASS_DATA = {
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 81,
-          "summary": "Kupfer/Gold-Trend (13W) +3.7 %, VIX bei 23.8, DXY +1.9 %."
+          "score": 79,
+          "summary": "Kupfer/Gold-Trend (13W) +2.7 %, VIX bei 23.6, DXY +2.0 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
@@ -510,14 +510,14 @@ window.LIVE_COMPASS_DATA = {
       "name": "VusionGroup",
       "ticker": "VU.PA",
       "profile": "tradfi",
-      "price": 155.1,
+      "price": 145.6,
       "currency": "EUR",
-      "rsi": 63,
+      "rsi": 56,
       "scores": {
-        "1w": 60,
-        "1m": 60,
-        "1y": 55,
-        "5y": 50
+        "1w": 48,
+        "1m": 48,
+        "1y": 46,
+        "5y": 45
       },
       "regime": "Neutral",
       "pillars": {
@@ -526,12 +526,12 @@ window.LIVE_COMPASS_DATA = {
           "tone": "neutral"
         },
         "trend": {
-          "status": "Stark",
-          "tone": "bull"
-        },
-        "rel_vol": {
           "status": "Neutral",
           "tone": "neutral"
+        },
+        "rel_vol": {
+          "status": "Schwach",
+          "tone": "bear"
         },
         "valuation": {
           "status": "Schwach",
@@ -542,22 +542,22 @@ window.LIVE_COMPASS_DATA = {
         {
           "title": "Makro- & Liquiditätsregime",
           "score": 51,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
-          "score": 78,
-          "summary": "30T-Impuls +15.1 %, Abstand zum 200T-Schnitt 1.24x, RSI(14) bei 63."
+          "score": 63,
+          "summary": "30T-Impuls +5.5 %, Abstand zum 200T-Schnitt 1.15x, RSI(14) bei 56."
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 52,
-          "summary": "Kupfer/Gold-Trend (13W) +3.7 %, VIX bei 23.8, DXY +1.9 %."
+          "score": 34,
+          "summary": "Kupfer/Gold-Trend (13W) +2.7 %, VIX bei 23.6, DXY +2.0 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
-          "score": 40,
-          "summary": "Position in 52W-Spanne bei 49 %, Kapitulations-Index 14/100."
+          "score": 26,
+          "summary": "Position in 52W-Spanne bei 40 %, Kapitulations-Index 12/100."
         }
       ]
     },
@@ -566,9 +566,9 @@ window.LIVE_COMPASS_DATA = {
       "name": "Gold",
       "ticker": "GC=F",
       "profile": "tradfi",
-      "price": 3687.1,
+      "price": 3677.9,
       "currency": "USD",
-      "rsi": 37,
+      "rsi": 36,
       "scores": {
         "1w": 11,
         "1m": 13,
@@ -597,22 +597,22 @@ window.LIVE_COMPASS_DATA = {
       "signals": [
         {
           "title": "Makro- & Liquiditätsregime",
-          "score": 52,
-          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.7 (+1.4 % / 4W)."
+          "score": 51,
+          "summary": "M2-Wachstum +5.9 %, HY-Spreads 3.77 %, USD/JPY 159.6 (+1.3 % / 4W)."
         },
         {
           "title": "Trend- & Strukturqualität",
           "score": 14,
-          "summary": "30T-Impuls -9.5 %, Abstand zum 200T-Schnitt 0.85x, RSI(14) bei 37."
+          "summary": "30T-Impuls -9.7 %, Abstand zum 200T-Schnitt 0.85x, RSI(14) bei 36."
         },
         {
           "title": "Wachstums- & Rohstoff-Barometer",
-          "score": 36,
-          "summary": "Kupfer/Gold-Trend (13W) +3.7 %, VIX bei 23.8, DXY +1.9 %."
+          "score": 34,
+          "summary": "Kupfer/Gold-Trend (13W) +2.7 %, VIX bei 23.6, DXY +2.0 %."
         },
         {
           "title": "Bewertung & Zyklus-Position",
-          "score": 53,
+          "score": 52,
           "summary": "Position in 52W-Spanne bei 12 %, Kapitulations-Index 29/100."
         }
       ]
